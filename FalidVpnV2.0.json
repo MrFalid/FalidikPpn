@@ -289,9 +289,9 @@
     }
   },
   {
-    "remarks": "🛜 Обход белых списков (DE + LT)",
+    "remarks": "🛜 Обход белых списков (Auto)",
     "meta": {
-      "serverDescription": "Обход белых списков"
+      "serverDescription": "Авто-выбор лучшего сервера"
     },
     "dns": {
       "tag": "dns_out",
@@ -315,7 +315,24 @@
     "policy": {
       "system": { "statsOutboundUplink": true, "statsOutboundDownlink": true }
     },
+    "burstObservatory": {
+      "subjectSelector": ["proxy-lt", "proxy-de"],
+      "pingConfig": {
+        "destination": "https://connectivitycheck.gstatic.com/generate_204",
+        "interval": "1m",
+        "sampling": 5,
+        "timeout": "5s"
+      }
+    },
     "routing": {
+      "balancers": [
+        {
+          "tag": "bypass_balancer",
+          "selector": ["proxy-lt", "proxy-de"],
+          "strategy": { "type": "leastPing" },
+          "fallbackTag": "proxy-lt"
+        }
+      ],
       "rules": [
         { "ip": ["geoip:private"], "type": "field", "outboundTag": "direct" },
         { "type": "field", "domain": ["geosite:private"], "outboundTag": "direct" },
@@ -323,13 +340,13 @@
         {
           "type": "field",
           "domain": ["domain:habr.com", "domain:4pda.to", "domain:4pda.ru", "domain:2ip.io", "domain:2ip.ru", "domain:kemono.su", "domain:jut.su", "domain:kara.su", "domain:theins.ru", "domain:tvrain.ru", "domain:echo.msk.ru", "domain:the-village.ru", "domain:snob.ru", "domain:novayagazeta.ru", "domain:moscowtimes.ru"],
-          "outboundTag": "proxy"
+          "balancerTag": "bypass_balancer"
         },
         { "type": "field", "domain": ["full:m.mradx.net"], "outboundTag": "block" },
         { "ip": ["155.212.192.0/20", "95.163.32.0/19"], "type": "field", "outboundTag": "direct" },
         { "type": "field", "domain": ["regexp:\\.ru$", "regexp:\\.su$", "regexp:xn--p1ai$", "geosite:category-ru"], "outboundTag": "direct" },
         { "type": "field", "protocol": ["quic"], "outboundTag": "block" },
-        { "type": "field", "network": "tcp,udp", "outboundTag": "proxy" }
+        { "type": "field", "network": "tcp,udp", "balancerTag": "bypass_balancer" }
       ],
       "domainMatcher": "hybrid",
       "domainStrategy": "IPIfNonMatch"
@@ -423,11 +440,6 @@
           "xudpConcurrency": 16,
           "xudpProxyUDP443": "reject"
         }
-      },
-      {
-        "tag": "proxy",
-        "type": "selector",
-        "outbounds": ["proxy-lt", "proxy-de"]
       },
       {
         "tag": "direct",
