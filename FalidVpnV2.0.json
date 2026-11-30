@@ -230,70 +230,9 @@
       "protocol": "selector",
       "settings": {
         "outbounds": [
-          "🇫🇮 Обход белых списков №1",
-          "🇩🇪 Обход белых списков №2",
-          "🌐 Обычный VPN"
+          "🌐 Обычный VPN",
+          "🛡 Обход белых списков"
         ]
-      }
-    },
-    {
-      "tag": "🇫🇮 Обход белых списков №1",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.235.51.71",
-            "port": 443,
-            "users": [
-              {
-                "id": "3c17ead6-201a-4fba-8246-6327b911a1be",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "itunes.apple.com",
-          "publicKey": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
-          "shortId": "4bf84b30",
-          "spiderX": "/",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪 Обход белых списков №2",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "45.8.228.78",
-            "port": 443,
-            "users": [
-              {
-                "id": "a7881f0a-f0f8-4c13-8b30-1c2b1f0de389",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "fin-lte.datacore-hub.com",
-          "publicKey": "qfd64icxGw-CUfr3L0RQns_Ti3Wi7B_OCfHQwHlqRVo",
-          "shortId": "5db0504690a79512",
-          "spiderX": "/",
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -327,6 +266,36 @@
               }
             }
           }
+        }
+      }
+    },
+    {
+      "tag": "🛡 Обход белых списков",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.235.51.71",
+            "port": 443,
+            "users": [
+              {
+                "id": "3c17ead6-201a-4fba-8246-6327b911a1be",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "itunes.apple.com",
+          "publicKey": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
+          "shortId": "4bf84b30",
+          "spiderX": "/",
+          "fingerprint": "chrome"
         }
       }
     },
@@ -472,4 +441,4 @@
       }
     ]
   }
-      }
+}
