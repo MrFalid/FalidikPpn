@@ -1,294 +1,475 @@
 {
-  "remarks": "FalidikVpn",
-  "meta": {
-    "serverDescription": "🌐 all server"
+  "log": {
+    "loglevel": "warning"
   },
   "dns": {
     "servers": [
       {
+        "tag": "dns-domestic",
         "address": "77.88.8.8",
         "domains": [
-          "domain:ru","domain:su","domain:xn--p1ai","domain:yandex.net","domain:yandex.com",
-          "domain:yastatic.net","domain:vk.com","domain:vk.me","domain:userapi.com","domain:mycdn.me",
-          "domain:ozonusercontent.com","domain:2gis.com","domain:tcsgroup.io","domain:paywb.com",
-          "domain:linksecurepayment.com"
+          "domain:imgsmail.ru",
+          "domain:odnoklassniki.ru",
+          "domain:odkl.ru",
+          "domain:vkvideo.ru",
+          "domain:vkuserphoto.ru",
+          "domain:vkuseraudio.ru",
+          "domain:vk-apps.com",
+          "domain:vkpay.io",
+          "domain:vkplay.ru",
+          "domain:dzeninfra.ru",
+          "domain:2gis.ae",
+          "domain:2gis.am",
+          "domain:2gis.biz",
+          "domain:2gis.cz",
+          "domain:2gis.io",
+          "domain:2gis.kg",
+          "domain:2gis.kz",
+          "domain:2gis.net",
+          "domain:2gis.qa",
+          "domain:2gis.sa",
+          "domain:2gis.uz",
+          "domain:alfabank.com",
+          "domain:avito.net",
+          "domain:gosuslugi.org",
+          "domain:kinopoisk.net",
+          "domain:rutube.io",
+          "domain:ozon.de",
+          "domain:ozon.kz",
+          "domain:ozon.vip",
+          "domain:ozoncamp.pro",
+          "domain:ozoncloud.com",
+          "domain:ozonglobalevents.com",
+          "domain:ozonru.co.il",
+          "domain:ozonru.com",
+          "domain:ozonru.eu",
+          "domain:wildberries.am",
+          "domain:wildberries.az",
+          "domain:wildberries.ge",
+          "domain:wildberries.kg",
+          "domain:wildberries.kz",
+          "domain:wildberries.md",
+          "domain:wildberries.uz",
+          "domain:yads.tech",
+          "domain:yandex.aero",
+          "domain:yandex.az",
+          "domain:yandex.cloud",
+          "domain:yandex.com.am",
+          "domain:yandex.com.ge",
+          "domain:yandex.com.tr",
+          "domain:yandex.de",
+          "domain:yandex.ee",
+          "domain:yandex.eu",
+          "domain:yandex.fi",
+          "domain:yandex.fr",
+          "domain:yandex.jobs",
+          "domain:yandex.kg",
+          "domain:yandex.lt",
+          "domain:yandex.lv",
+          "domain:yandex.md",
+          "domain:yandex.org",
+          "domain:yandex.pl",
+          "domain:yandex.st",
+          "domain:yandex.sx",
+          "domain:yandex.tj",
+          "domain:yandex.tm",
+          "domain:yandex.tr",
+          "domain:yandex.ua",
+          "domain:yandex.uz",
+          "domain:yandexcloud.net",
+          "domain:yandexwebcache.net",
+          "domain:yandexwebcache.org",
+          "domain:webvisor.com",
+          "domain:webvisor.org",
+          "domain:vtb-capital.com",
+          "domain:vtbcapital.com",
+          "domain:alfabank.ru",
+          "domain:psbank.ru",
+          "domain:psb.ru",
+          "domain:mtsbank.ru",
+          "domain:gazprombank.ru",
+          "domain:vtb.ru",
+          "domain:mail.ru",
+          "domain:vk.ru",
+          "domain:vk.com",
+          "domain:vk-portal.net",
+          "domain:userapi.com",
+          "domain:cdn-vk.ru",
+          "domain:ok.ru",
+          "domain:okcdn.ru",
+          "domain:max.ru",
+          "domain:oneme.ru",
+          "domain:gosuslugi.ru",
+          "domain:gu-st.ru",
+          "domain:avito.ru",
+          "domain:avito.st",
+          "domain:2gis.ru",
+          "domain:2gis.com",
+          "domain:rutube.ru",
+          "domain:rutubelist.ru",
+          "domain:rzd.ru",
+          "domain:kinopoisk.ru",
+          "domain:dzen.ru",
+          "domain:auto.ru",
+          "domain:lemanapro.ru",
+          "domain:hrlink.ru",
+          "domain:evotor.ru",
+          "domain:lizaalert.org",
+          "domain:dobro.ru",
+          "domain:t2.ru",
+          "domain:ofd.ru",
+          "domain:sirius.online",
+          "domain:digital.gov.ru",
+          "domain:roskachestvo.gov.ru",
+          "domain:yandex.ru",
+          "domain:yandex.com",
+          "domain:yandex.net",
+          "domain:yandex.by",
+          "domain:yandex.kz",
+          "domain:ya.ru",
+          "domain:ya.cc",
+          "domain:yastatic.net",
+          "domain:yastat.net",
+          "domain:yastatic-net.ru",
+          "domain:yandexmetrica.com",
+          "domain:yandexadexchange.net",
+          "domain:yandex-team.ru",
+          "domain:yandexcom.net",
+          "domain:yndx.net",
+          "domain:yccdn.ru",
+          "domain:clck.ru",
+          "domain:clstorage.net",
+          "domain:static-storage.net",
+          "domain:ozon.ru",
+          "domain:ozone.ru",
+          "domain:ozonusercontent.com",
+          "domain:ozon.com",
+          "domain:ozon.app",
+          "domain:ozon.tech",
+          "domain:ozon.dev",
+          "domain:ozon.li",
+          "domain:o3.ru",
+          "domain:o3t.ru",
+          "domain:wildberries.ru",
+          "domain:wb.ru",
+          "domain:wbbasket.ru",
+          "domain:wb-basket.ru",
+          "domain:wbstatic.net",
+          "domain:wbstatic.ru",
+          "domain:wbcontent.net",
+          "domain:geobasket.ru",
+          "domain:rwb.ru",
+          "domain:wibes.ru",
+          "domain:wibes.com",
+          "domain:mobile-vk.com",
+          "domain:mradx.net",
+          "domain:mvk.com",
+          "domain:my.com",
+          "domain:mycdn.me",
+          "domain:vk.cc",
+          "domain:vk.link",
+          "domain:vk.me",
+          "domain:vk.team",
+          "domain:vkclips.app",
+          "domain:vkplay.live",
+          "domain:vkuser.net",
+          "domain:vkuservideo.net",
+          "domain:vkontakte.com",
+          "domain:vkontakte.ru",
+          "domain:vk-cdn.net",
+          "domain:vkuseraudio.com",
+          "domain:vkuseraudio.net",
+          "domain:vkuservideo.com",
+          "domain:vkuserlive.com",
+          "domain:vkuserlive.net"
         ],
         "skipFallback": true
       },
-      "https://1.1.1.1/dns-query"
+      {
+        "tag": "dns-remote",
+        "address": "https://cloudflare-dns.com/dns-query"
+      }
     ],
-    "serveStale": true,
     "queryStrategy": "UseIPv4",
-    "serveExpiredTTL": 43200
+    "disableFallbackIfMatch": true
   },
-  "log": { "loglevel": "warning" },
   "inbounds": [
     {
       "tag": "socks",
       "port": 10808,
       "listen": "127.0.0.1",
       "protocol": "socks",
-      "settings": { "udp": true, "auth": "noauth" },
-      "sniffing": { "enabled": true, "routeOnly": false, "destOverride": ["http","tls"] }
+      "settings": {
+        "udp": true,
+        "auth": "noauth"
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": ["http", "tls", "quic"]
+      }
     },
     {
       "tag": "http",
       "port": 10809,
       "listen": "127.0.0.1",
       "protocol": "http",
-      "settings": { "allowTransparent": false },
-      "sniffing": { "enabled": true, "routeOnly": false, "destOverride": ["http","tls"] }
+      "settings": {
+        "allowTransparent": false
+      },
+      "sniffing": {
+        "enabled": true,
+        "routeOnly": false,
+        "destOverride": ["http", "tls", "quic"]
+      }
     }
   ],
   "outbounds": [
     {
-      "tag": "proxy-a1", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.80.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "fM5aWONac8QpSRkZAu0lU9J4vcUbvFMG5XZ4tb1HCjY", "serverName": "assets.larchstatic.com", "shortId": "68e515cdcaf45ac7" } }
-    },
-    {
-      "tag": "proxy-a2", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.81.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "SzmRLpbYbcNV9U-s-kXwH8wLlPTmFfbTAMRLdpMzRRU", "serverName": "fonts.larchstatic.com", "shortId": "b7300bf69e6076d9" } }
-    },
-    {
-      "tag": "proxy-a3", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.58.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "2hRjMXLdqeL0oDF7iYg4GCaiCbhn63SorLvGUrBOhhw", "serverName": "icons.larchstatic.com", "shortId": "520eedb2c168d6e2" } }
-    },
-    {
-      "tag": "proxy-a4", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "191.217.243.139", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "6gFQzTLVYM4DFpy_t0pkB9zmUlGgBil6pyVkeXIC6BI", "serverName": "sprites.larchstatic.com", "shortId": "00e1505333e3b34e" } }
-    },
-    {
-      "tag": "proxy-a5", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.82.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "F7ZpMFxC-9vcFNUedAfX2EUkSf4cMVx88SVWwoXtKy0", "serverName": "styles.larchstatic.com", "shortId": "f0014d9b2a6a05fb" } }
-    },
-    {
-      "tag": "proxy-a6", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.83.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "EKAOyR9pvfEOb-CZAn3sIDBK_WVD0or_Z63SKOSek3Q", "serverName": "images.larchstatic.com", "shortId": "eb6fecc62eed8fef" } }
-    },
-    {
-      "tag": "proxy-a7", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.59.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "MjaUtFkE6ixuIEtwOL6WyqVCNSHGtaVni24zlX7mLG4", "serverName": "tiles.larchstatic.com", "shortId": "42b9f63ff14ecbe9" } }
-    },
-    {
-      "tag": "proxy-a8", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "31.57.211.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8", "serverName": "thumbs.larchstatic.com", "shortId": "441f606393768ae4" } }
-    },
-    {
-      "tag": "proxy-a9", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.56.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI", "serverName": "maps.larchstatic.com", "shortId": "3fe053968bc3e763" } }
-    },
-    {
-      "tag": "proxy-a10", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "217.60.57.77", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM", "serverName": "glyphs.larchstatic.com", "shortId": "c41e35299956dfb4" } }
-    },
-    {
-      "tag": "proxy-a11", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "31.58.212.76", "port": 8443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM", "serverName": "frames.larchstatic.com", "shortId": "8c5d1aac44870976" } }
-    },
-    {
-      "tag": "proxy-b1", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "park.taxi-voronezh.best", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "vR1PflfiPGXc44O6u1ZDCe0Tyq_s9h8sTjNEvHViY0Q", "serverName": "park.taxi-voronezh.best" } }
-    },
-    {
-      "tag": "proxy-b2", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "ogon.kuznitsa-schastya.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "ZvxlWR11q4V9A3HD0zZPFy8IX4pyCVZc5HSP1_8eNkU", "serverName": "ogon.kuznitsa-schastya.live" } }
-    },
-    {
-      "tag": "proxy-b3", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "elbrus.kavkazsvyaz.best", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "ZoyOcmKluR9PdXf5NMwXNbuKPEVfeh3jGTB3VHN6aEk", "serverName": "elbrus.kavkazsvyaz.best" } }
-    },
-    {
-      "tag": "proxy-b4", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "osetia.kavkazsvyaz.best", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "7gAZo1toQ68RLq2eNQ0D7c7sNHtwSeTYOuKd5NH1ig8", "serverName": "osetia.kavkazsvyaz.best" } }
-    },
-    {
-      "tag": "proxy-b5", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "semena.dachniki.rest", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "yNMSvSKh1eoK4xONcA_N13qHb4eSPt5By3XjMbUUXgY", "serverName": "semena.dachniki.rest" } }
-    },
-    {
-      "tag": "proxy-b6", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "moskva.coachbzns.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "kL5kmJzHpYCKwzk8NBnt2IQ9ZHieknWyeLsFWgSOkDI", "serverName": "moskva.coachbzns.live" } }
-    },
-    {
-      "tag": "proxy-b7", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "vietnam.rigged.asia", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "02cRy5cWLOtMVDjrM-VEhCQx6EF-oAk_O_A02Y2rlwQ", "serverName": "vietnam.rigged.asia" } }
-    },
-    {
-      "tag": "proxy-b8", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "shashlyk.dachniki.rest", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "2pAsaPtI6fYnE0iV8eElJrWsx-EieCRXCyqnEQrToy0", "serverName": "shashlyk.dachniki.rest" } }
-    },
-    {
-      "tag": "proxy-b9", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "sosedi.dachniki.rest", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "6-Hi9YfreXbDqz8Z4YD5nXaztE3xAIION_FXxQ35PiI", "serverName": "sosedi.dachniki.rest" } }
-    },
-    {
-      "tag": "proxy-b10", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "teplitsa.dachniki.rest", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "x6WECn58N8qM0h_f4uDSIt5cFfyZvD78UqGhvOadUXA", "serverName": "teplitsa.dachniki.rest" } }
-    },
-    {
-      "tag": "proxy-b11", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "peterburg.pekarnya-na-35.shop", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "GYJR1254USTWe0Uv2LWF1wYgke6gTezk5Myw4CKqs2Q", "serverName": "peterburg.pekarnya-na-35.shop" } }
-    },
-    {
-      "tag": "proxy-b12", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "vladimir.pekarnya-na-35.shop", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "gQozVp2wnh54BLPC-vu3cll5vGDpTFBACOoRLATxzjg", "serverName": "vladimir.pekarnya-na-35.shop" } }
-    },
-    {
-      "tag": "proxy-b13", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "sumin.sovietstore.shop", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "z1mD_h5h668jGnh73BZnl52wyM8AYwdcZzpJEssHTnQ", "serverName": "sumin.sovietstore.shop" } }
-    },
-    {
-      "tag": "proxy-b14", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "business.coachbzns.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "YGVJ96Lr03THBIDm8EQ0b8i7xIDKK8vnipxwIo0QLR0", "serverName": "business.coachbzns.live" } }
-    },
-    {
-      "tag": "proxy-b15", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "ussr.sovietstore.shop", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "CvfbCYPbOcyWcgVGPiM8rWTwuXQaiJJULvQR2_dXMho", "serverName": "ussr.sovietstore.shop" } }
-    },
-    {
-      "tag": "proxy-b16", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "gagarin.sovietstore.shop", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "ELn3p5oiCRgRH-0hZzImxVUWp-o9CHi4mFpm4mF4KEI", "serverName": "gagarin.sovietstore.shop" } }
-    },
-    {
-      "tag": "proxy-b17", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "abakan.supermama.mom", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "uRHyfYaGqp2VDtE7KTNZ8zzc0zfConcwiL0XR_4ETjA", "serverName": "abakan.supermama.mom" } }
-    },
-    {
-      "tag": "proxy-b18", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "subbota.banya.beer", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "gg5cZ86cor0-010-QVOluyanugUycP_OvTUSdw9vKno", "serverName": "subbota.banya.beer" } }
-    },
-    {
-      "tag": "proxy-b19", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "par.banya.beer", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "41OvNTrnRniGgvjaKJgr3-RFHUM7WDLZfKEih6TqCAM", "serverName": "par.banya.beer" } }
-    },
-    {
-      "tag": "proxy-b20", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "moscow.stroyka.sbs", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "z5x3_geFtGUFQLxdTL67CBUqSAu00d9DhKqsrF6CpBo", "serverName": "moscow.stroyka.sbs" } }
-    },
-    {
-      "tag": "proxy-b21", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "kran.stroyka.sbs", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "4lK4wCzeZC4NA3YU6CspHx4wOi4HQi1Sq0z13OxKQk0", "serverName": "kran.stroyka.sbs" } }
-    },
-    {
-      "tag": "proxy-b22", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "msk.leaderpro.click", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "VvsPaC91peQ6LvoV9XmpuGFtAa-5JaHqQ4MdPX1mqAw", "serverName": "msk.leaderpro.click" } }
-    },
-    {
-      "tag": "proxy-b23", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "ryazan.coachbzns.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "fFCFrgFeTBGTco0PeTSc84CDX9D3gqTvvGrvI1oSQ04", "serverName": "ryazan.coachbzns.live" } }
-    },
-    {
-      "tag": "proxy-b24", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "admin.coachbzns.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "rn85plWyTGmJs2Q43X_JK_LQyhAXh95JPYPvGr-k2FI", "serverName": "admin.coachbzns.live" } }
-    },
-    {
-      "tag": "proxy-b25", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "jvs3p7k4.banya.beer", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "OHXzH_KoB4PdPJqlTemvgvDaj7sphk9vK2Unya5w-XE", "serverName": "jvs3p7k4.banya.beer" } }
-    },
-    {
-      "tag": "proxy-b26", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "mj6df2xs.bolen-rybalkoi.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "1f5L4tVSEy2qteqlBWR0sBSx328D92dEwJIr3zDxVRY", "serverName": "mj6df2xs.bolen-rybalkoi.live" } }
-    },
-    {
-      "tag": "proxy-b27", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "yf6uapzv.codelulz.lol", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "BDWGkQ8YhDNeKNH-3mztuyo4RgRWMOVqgmpMFt14zXI", "serverName": "yf6uapzv.codelulz.lol" } }
-    },
-    {
-      "tag": "proxy-b28", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "pivo.bolen-rybalkoi.live", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "UKC76dK9hINcVpsCft3OicGIPrddbhvhIST5Qv_-ehM", "serverName": "pivo.bolen-rybalkoi.live" } }
-    },
-    {
-      "tag": "proxy-b29", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "kazan.tatarpizza.shop", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "fWp19Vr08EaeOwZMm7RXgJOQ2hfTdimFFoaGE0i_pzU", "serverName": "kazan.tatarpizza.shop" } }
-    },
-    {
-      "tag": "proxy-b30", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "lyon.kultura.pics", "port": 443, "users": [{ "id": "161ef251-a863-4ff0-bf09-2f5e99d6f502", "encryption": "none", "flow": "" }] }] },
-      "streamSettings": { "network": "xhttp", "security": "reality", "xhttpSettings": { "mode": "stream-up", "host": "lyon.kultura.pics", "path": "/befdf84c0fbf", "extra": { "xmux": { "cMaxReuseTimes": 0, "maxConnections": "2-4", "hKeepAlivePeriod": 0, "hMaxRequestTimes": "600-900", "hMaxReusableSecs": "600-1200" }, "xPaddingBytes": "100-1000", "scMaxBufferedPosts": 30, "scStreamUpServerSecs": "20-80" } }, "realitySettings": { "serverName": "lyon.kultura.pics", "publicKey": "wgD_8x-YjsaEJXap_wG_Nt06YE43vJN283mT2enfCSc", "fingerprint": "firefox" } }
-    },
-    {
-      "tag": "proxy-b31", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "kfc.williambrosky41.co.uk", "port": 443, "users": [{ "id": "161ef251-a863-4ff0-bf09-2f5e99d6f502", "encryption": "none", "flow": "" }] }] },
-      "streamSettings": { "network": "xhttp", "security": "reality", "xhttpSettings": { "mode": "stream-up", "host": "kfc.williambrosky41.co.uk", "path": "/a9c392364164", "extra": { "xmux": { "cMaxReuseTimes": 0, "maxConnections": "2-4", "hKeepAlivePeriod": 0, "hMaxRequestTimes": "600-900", "hMaxReusableSecs": "600-1200" }, "xPaddingBytes": "100-1000", "scMaxBufferedPosts": 30, "scStreamUpServerSecs": "20-80" } }, "realitySettings": { "serverName": "kfc.williambrosky41.co.uk", "publicKey": "vB8B40nsa8hdzq1Yn0nnfsCfMkKpVnewkqBjWaBpOno", "fingerprint": "firefox" } }
-    },
-    {
-      "tag": "🌐 all server", "protocol": "vless",
-      "settings": { "vnext": [{ "address": "168.113.141.180", "port": 443, "users": [{ "id": "7b27638a-3d16-45a0-8c89-7557ea5c3477", "encryption": "none", "flow": "xtls-rprx-vision" }] }] },
-      "streamSettings": { "network": "tcp", "security": "reality", "realitySettings": { "fingerprint": "firefox", "publicKey": "6gFQzTLVYM4DFpy_t0pkB9zmUlGgBil6pyVkeXIC6BI", "serverName": "sprites.larchstatic.com", "shortId": "00e1505333e3b34e" } }
-    },
-    { "tag": "direct", "protocol": "freedom", "settings": { "domainStrategy": "UseIPv4" } },
-    { "tag": "block", "protocol": "blackhole" },
-    { "tag": "dns-out", "protocol": "dns" }
-  ],
-  "burstObservatory": {
-    "subjectSelector": ["proxy-a", "proxy-b", "🌐 all server"],
-    "pingConfig": {
-      "destination": "https://connectivitycheck.gstatic.com/generate_204",
-      "interval": "1m",
-      "sampling": 5,
-      "timeout": "5s"
-    }
-  },
-  "routing": {
-    "domainStrategy": "AsIs",
-    "domainMatcher": "hybrid",
-    "balancers": [
-      {
-        "tag": "Super_Balancer",
-        "selector": ["proxy-a", "proxy-b", "🌐 all server"],
-        "strategy": { "type": "leastLoad", "settings": { "maxRTT": "1s", "expected": 3, "tolerance": 0.15 } },
-        "fallbackTag": "🌐 all server"
+      "tag": "proxy",
+      "protocol": "selector",
+      "settings": {
+        "outbounds": [
+          "🇫🇮 Обход белых списков №1",
+          "🇩🇪 Обход белых списков №2",
+          "🌐 Обычный VPN"
+        ]
       }
-    ],
+    },
+    {
+      "tag": "🇫🇮 Обход белых списков №1",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "172.235.51.71",
+            "port": 443,
+            "users": [
+              {
+                "id": "3c17ead6-201a-4fba-8246-6327b911a1be",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "itunes.apple.com",
+          "publicKey": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
+          "shortId": "4bf84b30",
+          "spiderX": "/",
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 Обход белых списков №2",
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "45.8.228.78",
+            "port": 443,
+            "users": [
+              {
+                "id": "a7881f0a-f0f8-4c13-8b30-1c2b1f0de389",
+                "encryption": "none",
+                "flow": "xtls-rprx-vision"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "fin-lte.datacore-hub.com",
+          "publicKey": "qfd64icxGw-CUfr3L0RQns_Ti3Wi7B_OCfHQwHlqRVo",
+          "shortId": "5db0504690a79512",
+          "spiderX": "/",
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "tag": "🌐 Обычный VPN",
+      "protocol": "vmess",
+      "settings": {
+        "vnext": [
+          {
+            "address": "84.17.41.2",
+            "port": 18000,
+            "users": [
+              {
+                "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+                "alterId": 0,
+                "security": "auto"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "none",
+        "tcpSettings": {
+          "header": {
+            "type": "http",
+            "request": {
+              "path": ["/ws?ed=2048"],
+              "headers": {
+                "Host": ["vmess.lbw666.dpdns.org"]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "tag": "direct",
+      "protocol": "freedom"
+    },
+    {
+      "tag": "block",
+      "protocol": "blackhole"
+    },
+    {
+      "tag": "dns-out",
+      "protocol": "dns"
+    }
+  ],
+  "routing": {
+    "domainMatcher": "hybrid",
+    "domainStrategy": "AsIs",
     "rules": [
-      { "type": "field", "ip": ["77.88.8.8", "77.88.8.1"], "outboundTag": "direct" },
-      { "type": "field", "port": "53", "network": "tcp,udp", "outboundTag": "dns-out" },
-      { "type": "field", "port": "443", "network": "udp", "outboundTag": "block" },
-      { "type": "field", "domain": ["domain:doubleclick.net","domain:googlesyndication.com","domain:googleadservices.com","domain:google-analytics.com","domain:googletagmanager.com","domain:app-measurement.com","domain:adnxs.com","domain:criteo.com","domain:scorecardresearch.com","domain:taboola.com","domain:outbrain.com","domain:an.yandex.ru","domain:mc.yandex.ru","domain:adfox.ru","domain:adriver.ru","domain:ad.mail.ru","domain:mradx.net"], "outboundTag": "block" },
-      { "type": "field", "protocol": ["bittorrent"], "outboundTag": "direct" },
-      { "type": "field", "ip": ["10.0.0.0/8","172.16.0.0/12","192.168.0.0/16","127.0.0.0/8","169.254.0.0/16","100.64.0.0/10","::1/128","fc00::/7","fe80::/10"], "outboundTag": "direct" },
-      { "type": "field", "domain": ["domain:ru","domain:su","domain:xn--p1ai","domain:yandex.net","domain:yandex.com","domain:yastatic.net","domain:vk.com","domain:vk.me","domain:userapi.com","domain:mycdn.me","domain:ozonusercontent.com","domain:2gis.com","domain:tcsgroup.io","domain:paywb.com","domain:linksecurepayment.com"], "outboundTag": "direct" },
-      { "type": "field", "network": "tcp,udp", "balancerTag": "Super_Balancer" }
+      {
+        "type": "field",
+        "inboundTag": ["dns-domestic"],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "inboundTag": ["dns-remote"],
+        "outboundTag": "proxy"
+      },
+      {
+        "port": "53",
+        "type": "field",
+        "network": "tcp,udp",
+        "outboundTag": "dns-out"
+      },
+      {
+        "ip": ["77.88.8.8/32"],
+        "port": "53",
+        "type": "field",
+        "network": "tcp,udp",
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "domain:gov.ru",
+          "domain:gosuslugi.ru",
+          "domain:gosuslugi.org",
+          "domain:gu-st.ru",
+          "domain:government.ru",
+          "domain:kremlin.ru",
+          "domain:mos.ru",
+          "domain:mos.city",
+          "domain:nalog.ru",
+          "domain:nalog.xn--p1ai",
+          "domain:cikrf.ru",
+          "domain:izbirkom.ru",
+          "domain:mvd.ru",
+          "domain:sudrf.ru",
+          "domain:gosuslugi.ru.net"
+        ],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "domain:sberbank.ru",
+          "domain:sberbank.com",
+          "domain:sber.ru",
+          "domain:sbrf.ru",
+          "domain:sbrf.com",
+          "domain:sberbank1.ru",
+          "domain:sber.online",
+          "domain:sber.pro",
+          "domain:sberpay.ru",
+          "domain:sbpay.ru",
+          "domain:sberid.ru",
+          "domain:tinkoff.ru",
+          "domain:tinkoff.com",
+          "domain:tbank.ru",
+          "domain:t-bank.ru",
+          "domain:tcsbank.ru",
+          "domain:tinkoffbank.ru",
+          "domain:tinkoffinsurance.ru",
+          "domain:tinkoffcredit.ru",
+          "domain:tinkofffund.ru",
+          "domain:tinkoffmobile.ru",
+          "domain:vtb.ru",
+          "domain:alfabank.ru",
+          "domain:psbank.ru",
+          "domain:mtsbank.ru",
+          "domain:gazprombank.ru"
+        ],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "protocol": ["bittorrent"],
+        "outboundTag": "block"
+      },
+      {
+        "type": "field",
+        "domain": [
+          "domain:rutracker.org",
+          "domain:rutor.info",
+          "domain:nnmclub.to",
+          "domain:kinozal.tv",
+          "domain:rutracker.net",
+          "domain:torrentgalaxy.to",
+          "domain:1337x.to",
+          "domain:rarbg.to",
+          "domain:nyaa.si",
+          "domain:thepiratebay.org",
+          "domain:limetorrents.info"
+        ],
+        "outboundTag": "block"
+      },
+      {
+        "ip": [
+          "127.0.0.0/8",
+          "10.0.0.0/8",
+          "172.16.0.0/12",
+          "192.168.0.0/16",
+          "169.254.0.0/16",
+          "100.64.0.0/10",
+          "::1/128",
+          "fc00::/7",
+          "fe80::/10"
+        ],
+        "type": "field",
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "domain": ["domain:localhost", "domain:local"],
+        "outboundTag": "direct"
+      },
+      {
+        "type": "field",
+        "network": "tcp,udp",
+        "outboundTag": "proxy"
+      }
     ]
   }
-    }
+      }
