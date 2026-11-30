@@ -1,126 +1,82 @@
 {
-  "log": {
-    "loglevel": "warning"
-  },
-  "dns": {
-    "servers": [
+  "Name": "VPN + Обход",
+  "Servers": [
+    {
+      "Name": "🌐 Обычный VPN",
+      "Address": "84.17.41.2",
+      "Port": 18000,
+      "Protocol": "vmess",
+      "UUID": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "AlterId": 0,
+      "Security": "auto",
+      "Network": "tcp",
+      "HeaderType": "http",
+      "Host": "vmess.lbw666.dpdns.org",
+      "Path": "/ws?ed=2048"
+    },
+    {
+      "Name": "🛡 Обход белых списков",
+      "Address": "172.235.51.71",
+      "Port": 443,
+      "Protocol": "vless",
+      "UUID": "3c17ead6-201a-4fba-8246-6327b911a1be",
+      "Flow": "xtls-rprx-vision",
+      "Network": "tcp",
+      "Security": "reality",
+      "SNI": "itunes.apple.com",
+      "PublicKey": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
+      "ShortId": "4bf84b30",
+      "Fingerprint": "chrome"
+    }
+  ],
+  "Routing": {
+    "DomainStrategy": "AsIs",
+    "Rules": [
       {
-        "tag": "dns-domestic",
-        "address": "77.88.8.8",
-        "domains": [
-          "domain:imgsmail.ru",
-          "domain:odnoklassniki.ru",
-          "domain:odkl.ru",
-          "domain:vkvideo.ru",
-          "domain:vkuserphoto.ru",
-          "domain:vkuseraudio.ru",
-          "domain:vk-apps.com",
-          "domain:vkpay.io",
-          "domain:vkplay.ru",
-          "domain:dzeninfra.ru",
-          "domain:2gis.ae",
-          "domain:2gis.am",
-          "domain:2gis.biz",
-          "domain:2gis.cz",
-          "domain:2gis.io",
-          "domain:2gis.kg",
-          "domain:2gis.kz",
-          "domain:2gis.net",
-          "domain:2gis.qa",
-          "domain:2gis.sa",
-          "domain:2gis.uz",
-          "domain:alfabank.com",
-          "domain:avito.net",
+        "Type": "field",
+        "OutboundTag": "direct",
+        "Domain": [
+          "domain:gov.ru",
+          "domain:gosuslugi.ru",
           "domain:gosuslugi.org",
-          "domain:kinopoisk.net",
-          "domain:rutube.io",
-          "domain:ozon.de",
-          "domain:ozon.kz",
-          "domain:ozon.vip",
-          "domain:ozoncamp.pro",
-          "domain:ozoncloud.com",
-          "domain:ozonglobalevents.com",
-          "domain:ozonru.co.il",
-          "domain:ozonru.com",
-          "domain:ozonru.eu",
-          "domain:wildberries.am",
-          "domain:wildberries.az",
-          "domain:wildberries.ge",
-          "domain:wildberries.kg",
-          "domain:wildberries.kz",
-          "domain:wildberries.md",
-          "domain:wildberries.uz",
-          "domain:yads.tech",
-          "domain:yandex.aero",
-          "domain:yandex.az",
-          "domain:yandex.cloud",
-          "domain:yandex.com.am",
-          "domain:yandex.com.ge",
-          "domain:yandex.com.tr",
-          "domain:yandex.de",
-          "domain:yandex.ee",
-          "domain:yandex.eu",
-          "domain:yandex.fi",
-          "domain:yandex.fr",
-          "domain:yandex.jobs",
-          "domain:yandex.kg",
-          "domain:yandex.lt",
-          "domain:yandex.lv",
-          "domain:yandex.md",
-          "domain:yandex.org",
-          "domain:yandex.pl",
-          "domain:yandex.st",
-          "domain:yandex.sx",
-          "domain:yandex.tj",
-          "domain:yandex.tm",
-          "domain:yandex.tr",
-          "domain:yandex.ua",
-          "domain:yandex.uz",
-          "domain:yandexcloud.net",
-          "domain:yandexwebcache.net",
-          "domain:yandexwebcache.org",
-          "domain:webvisor.com",
-          "domain:webvisor.org",
-          "domain:vtb-capital.com",
-          "domain:vtbcapital.com",
+          "domain:gu-st.ru",
+          "domain:government.ru",
+          "domain:kremlin.ru",
+          "domain:mos.ru",
+          "domain:mos.city",
+          "domain:nalog.ru",
+          "domain:nalog.xn--p1ai",
+          "domain:cikrf.ru",
+          "domain:izbirkom.ru",
+          "domain:mvd.ru",
+          "domain:sudrf.ru",
+          "domain:gosuslugi.ru.net",
+          "domain:sberbank.ru",
+          "domain:sberbank.com",
+          "domain:sber.ru",
+          "domain:sbrf.ru",
+          "domain:sbrf.com",
+          "domain:sberbank1.ru",
+          "domain:sber.online",
+          "domain:sber.pro",
+          "domain:sberpay.ru",
+          "domain:sbpay.ru",
+          "domain:sberid.ru",
+          "domain:tinkoff.ru",
+          "domain:tinkoff.com",
+          "domain:tbank.ru",
+          "domain:t-bank.ru",
+          "domain:tcsbank.ru",
+          "domain:tinkoffbank.ru",
+          "domain:tinkoffinsurance.ru",
+          "domain:tinkoffcredit.ru",
+          "domain:tinkofffund.ru",
+          "domain:tinkoffmobile.ru",
+          "domain:vtb.ru",
           "domain:alfabank.ru",
           "domain:psbank.ru",
-          "domain:psb.ru",
           "domain:mtsbank.ru",
           "domain:gazprombank.ru",
-          "domain:vtb.ru",
-          "domain:mail.ru",
-          "domain:vk.ru",
-          "domain:vk.com",
-          "domain:vk-portal.net",
-          "domain:userapi.com",
-          "domain:cdn-vk.ru",
-          "domain:ok.ru",
-          "domain:okcdn.ru",
-          "domain:max.ru",
-          "domain:oneme.ru",
-          "domain:gosuslugi.ru",
-          "domain:gu-st.ru",
-          "domain:avito.ru",
-          "domain:avito.st",
-          "domain:2gis.ru",
-          "domain:2gis.com",
-          "domain:rutube.ru",
-          "domain:rutubelist.ru",
-          "domain:rzd.ru",
-          "domain:kinopoisk.ru",
-          "domain:dzen.ru",
-          "domain:auto.ru",
-          "domain:lemanapro.ru",
-          "domain:hrlink.ru",
-          "domain:evotor.ru",
-          "domain:lizaalert.org",
-          "domain:dobro.ru",
-          "domain:t2.ru",
-          "domain:ofd.ru",
-          "domain:sirius.online",
-          "domain:digital.gov.ru",
-          "domain:roskachestvo.gov.ru",
           "domain:yandex.ru",
           "domain:yandex.com",
           "domain:yandex.net",
@@ -181,225 +137,43 @@
           "domain:vkuseraudio.net",
           "domain:vkuservideo.com",
           "domain:vkuserlive.com",
-          "domain:vkuserlive.net"
-        ],
-        "skipFallback": true
-      },
-      {
-        "tag": "dns-remote",
-        "address": "https://cloudflare-dns.com/dns-query"
-      }
-    ],
-    "queryStrategy": "UseIPv4",
-    "disableFallbackIfMatch": true
-  },
-  "inbounds": [
-    {
-      "tag": "socks",
-      "port": 10808,
-      "listen": "127.0.0.1",
-      "protocol": "socks",
-      "settings": {
-        "udp": true,
-        "auth": "noauth"
-      },
-      "sniffing": {
-        "enabled": true,
-        "routeOnly": false,
-        "destOverride": ["http", "tls", "quic"]
-      }
-    },
-    {
-      "tag": "http",
-      "port": 10809,
-      "listen": "127.0.0.1",
-      "protocol": "http",
-      "settings": {
-        "allowTransparent": false
-      },
-      "sniffing": {
-        "enabled": true,
-        "routeOnly": false,
-        "destOverride": ["http", "tls", "quic"]
-      }
-    }
-  ],
-  "outbounds": [
-    {
-      "tag": "proxy",
-      "protocol": "selector",
-      "settings": {
-        "outbounds": [
-          "🌐 Обычный VPN",
-          "🛡 Обход белых списков"
-        ]
-      }
-    },
-    {
-      "tag": "🌐 Обычный VPN",
-      "protocol": "vmess",
-      "settings": {
-        "vnext": [
-          {
-            "address": "84.17.41.2",
-            "port": 18000,
-            "users": [
-              {
-                "id": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-                "alterId": 0,
-                "security": "auto"
-              }
-            ]
-          }
+          "domain:vkuserlive.net",
+          "domain:mail.ru",
+          "domain:vk.ru",
+          "domain:vk.com",
+          "domain:vk-portal.net",
+          "domain:userapi.com",
+          "domain:cdn-vk.ru",
+          "domain:ok.ru",
+          "domain:okcdn.ru",
+          "domain:max.ru",
+          "domain:oneme.ru",
+          "domain:avito.ru",
+          "domain:avito.st",
+          "domain:2gis.ru",
+          "domain:2gis.com",
+          "domain:rutube.ru",
+          "domain:rutubelist.ru",
+          "domain:rzd.ru",
+          "domain:kinopoisk.ru",
+          "domain:dzen.ru",
+          "domain:auto.ru",
+          "domain:lemanapro.ru",
+          "domain:hrlink.ru",
+          "domain:evotor.ru",
+          "domain:lizaalert.org",
+          "domain:dobro.ru",
+          "domain:t2.ru",
+          "domain:ofd.ru",
+          "domain:sirius.online",
+          "domain:digital.gov.ru",
+          "domain:roskachestvo.gov.ru"
         ]
       },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "none",
-        "tcpSettings": {
-          "header": {
-            "type": "http",
-            "request": {
-              "path": ["/ws?ed=2048"],
-              "headers": {
-                "Host": ["vmess.lbw666.dpdns.org"]
-              }
-            }
-          }
-        }
-      }
-    },
-    {
-      "tag": "🛡 Обход белых списков",
-      "protocol": "vless",
-      "settings": {
-        "vnext": [
-          {
-            "address": "172.235.51.71",
-            "port": 443,
-            "users": [
-              {
-                "id": "3c17ead6-201a-4fba-8246-6327b911a1be",
-                "encryption": "none",
-                "flow": "xtls-rprx-vision"
-              }
-            ]
-          }
-        ]
-      },
-      "streamSettings": {
-        "network": "tcp",
-        "security": "reality",
-        "realitySettings": {
-          "serverName": "itunes.apple.com",
-          "publicKey": "rzeXNEmuocvPVMnmettRsJbHQGjQGaZoH7jNw_3GUD8",
-          "shortId": "4bf84b30",
-          "spiderX": "/",
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "tag": "direct",
-      "protocol": "freedom"
-    },
-    {
-      "tag": "block",
-      "protocol": "blackhole"
-    },
-    {
-      "tag": "dns-out",
-      "protocol": "dns"
-    }
-  ],
-  "routing": {
-    "domainMatcher": "hybrid",
-    "domainStrategy": "AsIs",
-    "rules": [
       {
-        "type": "field",
-        "inboundTag": ["dns-domestic"],
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "inboundTag": ["dns-remote"],
-        "outboundTag": "proxy"
-      },
-      {
-        "port": "53",
-        "type": "field",
-        "network": "tcp,udp",
-        "outboundTag": "dns-out"
-      },
-      {
-        "ip": ["77.88.8.8/32"],
-        "port": "53",
-        "type": "field",
-        "network": "tcp,udp",
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "domain": [
-          "domain:gov.ru",
-          "domain:gosuslugi.ru",
-          "domain:gosuslugi.org",
-          "domain:gu-st.ru",
-          "domain:government.ru",
-          "domain:kremlin.ru",
-          "domain:mos.ru",
-          "domain:mos.city",
-          "domain:nalog.ru",
-          "domain:nalog.xn--p1ai",
-          "domain:cikrf.ru",
-          "domain:izbirkom.ru",
-          "domain:mvd.ru",
-          "domain:sudrf.ru",
-          "domain:gosuslugi.ru.net"
-        ],
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "domain": [
-          "domain:sberbank.ru",
-          "domain:sberbank.com",
-          "domain:sber.ru",
-          "domain:sbrf.ru",
-          "domain:sbrf.com",
-          "domain:sberbank1.ru",
-          "domain:sber.online",
-          "domain:sber.pro",
-          "domain:sberpay.ru",
-          "domain:sbpay.ru",
-          "domain:sberid.ru",
-          "domain:tinkoff.ru",
-          "domain:tinkoff.com",
-          "domain:tbank.ru",
-          "domain:t-bank.ru",
-          "domain:tcsbank.ru",
-          "domain:tinkoffbank.ru",
-          "domain:tinkoffinsurance.ru",
-          "domain:tinkoffcredit.ru",
-          "domain:tinkofffund.ru",
-          "domain:tinkoffmobile.ru",
-          "domain:vtb.ru",
-          "domain:alfabank.ru",
-          "domain:psbank.ru",
-          "domain:mtsbank.ru",
-          "domain:gazprombank.ru"
-        ],
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "protocol": ["bittorrent"],
-        "outboundTag": "block"
-      },
-      {
-        "type": "field",
-        "domain": [
+        "Type": "field",
+        "OutboundTag": "block",
+        "Domain": [
           "domain:rutracker.org",
           "domain:rutor.info",
           "domain:nnmclub.to",
@@ -411,33 +185,35 @@
           "domain:nyaa.si",
           "domain:thepiratebay.org",
           "domain:limetorrents.info"
-        ],
-        "outboundTag": "block"
+        ]
+      }
+    ]
+  },
+  "DNS": {
+    "Servers": [
+      {
+        "Address": "77.88.8.8",
+        "Domains": [
+          "domain:yandex.ru",
+          "domain:yandex.com",
+          "domain:yandex.net",
+          "domain:ya.ru",
+          "domain:yastatic.net",
+          "domain:vk.ru",
+          "domain:vk.com",
+          "domain:userapi.com",
+          "domain:ok.ru",
+          "domain:okcdn.ru",
+          "domain:mail.ru",
+          "domain:avito.ru",
+          "domain:2gis.ru",
+          "domain:ozon.ru",
+          "domain:wildberries.ru",
+          "domain:gosuslugi.ru"
+        ]
       },
       {
-        "ip": [
-          "127.0.0.0/8",
-          "10.0.0.0/8",
-          "172.16.0.0/12",
-          "192.168.0.0/16",
-          "169.254.0.0/16",
-          "100.64.0.0/10",
-          "::1/128",
-          "fc00::/7",
-          "fe80::/10"
-        ],
-        "type": "field",
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "domain": ["domain:localhost", "domain:local"],
-        "outboundTag": "direct"
-      },
-      {
-        "type": "field",
-        "network": "tcp,udp",
-        "outboundTag": "proxy"
+        "Address": "https://cloudflare-dns.com/dns-query"
       }
     ]
   }
